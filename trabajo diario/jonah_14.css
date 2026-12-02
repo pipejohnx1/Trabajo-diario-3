@@ -1,0 +1,11 @@
+table {
+    background-image:
+        linear-gradient(to bottom,
+            rgba(230, 142, 59, 0.51), rgb(185, 241, 159));
+    border-collapse: collapse;
+    border: 3px solid rgb(107, 241, 208);
+    margin: auto;
+    width: 70%;
+    margin-top: 50px;
+    caption-side: bottom;
+}
